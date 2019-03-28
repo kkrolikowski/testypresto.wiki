@@ -3,7 +3,7 @@ Aby uruchomić presto na wszystkich vmkach należy wykonać poniższe polecenie.
 
 `/opt/presto/bin/launcher start`
 
-Czekamy aż coordinator się uruchomi. W pliku:/var/presto/data/var/log/server.logpowinna być następująca informacja:
+Czekamy aż coordinator się uruchomi. W pliku:** /var/presto/data/var/log/server.log** powinna być następująca informacja:
 
 `INFO    main    com.facebook.presto.server.PrestoServer ======== SERVER STARTED ========`
 
